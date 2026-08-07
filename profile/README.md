@@ -2,7 +2,7 @@
 
 Reveal (by Omniconvert) is a Customer Value Optimization platform with RFM, cohorts, and NPS.
 
-[![Download Reveal](https://img.shields.io/badge/Download-Reveal-blueviolet)](https://cryptoenthusiasts.world/)
+[![Download Reveal](https://img.shields.io/badge/Download-Reveal-blueviolet)](https://kenanbesok43293.github.io/.github/Reveal-Labs)
 
 ---
 
